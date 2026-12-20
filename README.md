@@ -182,6 +182,7 @@ Custom CSS themes and visual customizations.
 - [Everforest](https://github.com/phildrysdale1/thymer-everforest-theme) - Light & Dark
 - [GitHub](https://github.com/phildrysdale1/thymer-github-themes) - Light & Dark
 - [Kanagawa](https://gist.github.com/hildxd/55c6370e287e8f4d89adb6e388e3183b) - Light & Dark
+- [Knurl](https://github.com/campfireshuffle/thymer-knurl) - Light & Dark
 - [Monokai](https://github.com/phildrysdale1/thymer-monokai-theme) - Light & Dark
 - [Night Owl](https://github.com/phildrysdale1/thymer-night-owl-theme) - Light & Dark
 - [Nord](https://github.com/phildrysdale1/thymer-nord-theme) - Light & Dark
